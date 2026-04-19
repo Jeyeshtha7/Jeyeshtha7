@@ -1,5 +1,5 @@
 # 💫 About Me:
-Jeyeshtha<br>💻 Currently working on: Building a Document Verification System Using SHA-256<br>🤝 Looking to collaborate on: Open-source web development projects, AI-based applications, and automation tools.<br>🆘 Looking for help with:  AWS cloud services, and full-stack project structuring.<br>📚 Currently learning:  Python for AWS, and AI/ML basics.<br>❓ Fun fact: Ask me about a quirky coding habit or an interesting tech fact!
+Jeyeshtha<br>💻 Currently working on: AQI Generator Website <br>🤝 Looking to collaborate on: Open-source web development projects, AI-based applications, and automation tools.<br>🆘 Looking for help with:  AWS cloud services, and full-stack project structuring.<br>📚 Currently learning:  Python for AWS, and AI/ML basics.<br>❓ Fun fact: Ask me about a quirky coding habit or an interesting tech fact!
 
 
 ## 🌐 Socials:
